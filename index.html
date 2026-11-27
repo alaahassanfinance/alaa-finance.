@@ -1,0 +1,1273 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>آلاء حسن الطيب | استشارات مالية وتسعير وضبط تكاليف</title>
+    <meta name="description" content="استشارات مالية وتشخيصية متخصصة لأصحاب المشاريع والشركات الناشئة في تسعير المنتجات والخدمات، ضبط التكاليف، وبناء أنظمة المحاسبة.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0F172A;
+            --primary-light: #1E293B;
+            --accent: #D97706;
+            --accent-hover: #B45309;
+            --accent-soft: #FEF3C7;
+            --bg-light: #F8FAFC;
+            --white: #FFFFFF;
+            --text-dark: #0F172A;
+            --text-muted: #475569;
+            --border: #E2E8F0;
+            --success: #059669;
+            --shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
+            --radius: 16px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        html[lang="en"] body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        .container {
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background: rgba(15, 23, 42, 0.96);
+            backdrop-filter: blur(10px);
+            color: var(--white);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .nav-wrapper {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 76px;
+            gap: 16px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: var(--white);
+        }
+
+        .brand-badge {
+            width: 42px;
+            height: 42px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, var(--accent), #F59E0B);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 1.1rem;
+            color: var(--primary);
+            flex-shrink: 0;
+        }
+
+        .brand-text strong {
+            display: block;
+            font-size: 1.05rem;
+            line-height: 1.2;
+        }
+
+        .brand-text span {
+            font-size: 0.78rem;
+            color: #CBD5E1;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 24px;
+            align-items: center;
+        }
+
+        nav a {
+            color: #E2E8F0;
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 600;
+            transition: color 0.2s;
+        }
+
+        nav a:hover {
+            color: #FBBF24;
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .lang-btn {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: var(--white);
+            padding: 7px 14px;
+            border-radius: 10px;
+            font-weight: 700;
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-family: inherit;
+        }
+
+        .lang-btn:hover {
+            background: var(--accent);
+            border-color: var(--accent);
+            color: var(--primary);
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 12px 24px;
+            border-radius: 12px;
+            font-weight: 700;
+            font-size: 0.95rem;
+            text-decoration: none;
+            cursor: pointer;
+            border: none;
+            transition: all 0.25s ease;
+            font-family: inherit;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: var(--white);
+            box-shadow: 0 4px 14px rgba(217, 119, 6, 0.35);
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--white);
+            border: 1.5px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .btn-outline:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: var(--white);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: radial-gradient(circle at top right, #1E293B 0%, #0F172A 70%);
+            color: var(--white);
+            padding: 84px 0 96px;
+            position: relative;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.25fr 0.75fr;
+            gap: 48px;
+            align-items: center;
+        }
+
+        .hero-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(217, 119, 6, 0.18);
+            border: 1px solid rgba(251, 191, 36, 0.35);
+            color: #FCD34D;
+            padding: 6px 16px;
+            border-radius: 999px;
+            font-size: 0.88rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: clamp(2rem, 4vw, 3.1rem);
+            font-weight: 800;
+            line-height: 1.25;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #FBBF24;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: #CBD5E1;
+            margin-bottom: 32px;
+            max-width: 620px;
+        }
+
+        .hero-cta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-bottom: 40px;
+        }
+
+        .hero-metrics {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            padding-top: 28px;
+            border-top: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .metric strong {
+            display: block;
+            font-size: 1.45rem;
+            color: #FBBF24;
+            font-weight: 800;
+        }
+
+        .metric span {
+            font-size: 0.85rem;
+            color: #94A3B8;
+        }
+
+        .hero-card {
+            background: rgba(30, 41, 59, 0.85);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 22px;
+            padding: 32px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.45);
+        }
+
+        .profile-header {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 22px;
+        }
+
+        .avatar-circle {
+            width: 68px;
+            height: 68px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #F59E0B, #B45309);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--primary);
+            flex-shrink: 0;
+        }
+
+        .profile-header h2 {
+            font-size: 1.25rem;
+            margin-bottom: 2px;
+        }
+
+        .profile-header p {
+            font-size: 0.88rem;
+            color: #FCD34D;
+            margin: 0;
+        }
+
+        .cred-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        .cred-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            font-size: 0.92rem;
+            color: #E2E8F0;
+        }
+
+        .cred-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #FBBF24;
+            margin-top: 9px;
+            flex-shrink: 0;
+        }
+
+        /* Sections */
+        section {
+            padding: 80px 0;
+        }
+
+        .section-head {
+            text-align: center;
+            max-width: 680px;
+            margin: 0 auto 52px;
+        }
+
+        .section-head .eyebrow {
+            color: var(--accent);
+            font-weight: 800;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        .section-head h2 {
+            font-size: clamp(1.7rem, 3vw, 2.3rem);
+            color: var(--primary);
+            margin-bottom: 12px;
+        }
+
+        .section-head p {
+            color: var(--text-muted);
+            font-size: 1.02rem;
+        }
+
+        /* Services Grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 24px;
+        }
+
+        .service-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 30px;
+            box-shadow: var(--shadow);
+            transition: transform 0.25s ease, border-color 0.25s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .service-card:hover {
+            transform: translateY(-6px);
+            border-color: var(--accent);
+        }
+
+        .service-icon {
+            width: 52px;
+            height: 52px;
+            border-radius: 14px;
+            background: var(--accent-soft);
+            color: var(--accent-hover);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+
+        .service-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: var(--primary);
+        }
+
+        .service-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 18px;
+            flex-grow: 1;
+        }
+
+        .service-deliverable {
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--primary);
+            background: #F1F5F9;
+            padding: 8px 12px;
+            border-radius: 8px;
+        }
+
+        /* Process */
+        .process-bg {
+            background: var(--white);
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 24px;
+        }
+
+        .step-card {
+            padding: 26px;
+            border-radius: var(--radius);
+            background: var(--bg-light);
+            border: 1px solid var(--border);
+            position: relative;
+        }
+
+        .step-num {
+            display: inline-block;
+            background: var(--primary);
+            color: #FBBF24;
+            font-weight: 800;
+            font-size: 0.85rem;
+            padding: 4px 12px;
+            border-radius: 8px;
+            margin-bottom: 14px;
+        }
+
+        .step-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+        }
+
+        .step-card p {
+            font-size: 0.92rem;
+            color: var(--text-muted);
+        }
+
+        /* Calculator */
+        .calc-wrapper {
+            background: var(--primary);
+            color: var(--white);
+            border-radius: 24px;
+            padding: 42px;
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 36px;
+            align-items: center;
+            box-shadow: 0 20px 40px rgba(15, 23, 42, 0.2);
+        }
+
+        .calc-inputs {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .form-group.full {
+            grid-column: 1 / -1;
+        }
+
+        .form-group label {
+            font-size: 0.88rem;
+            font-weight: 600;
+            color: #CBD5E1;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            padding: 12px 14px;
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            background: rgba(255, 255, 255, 0.07);
+            color: var(--white);
+            font-family: inherit;
+            font-size: 0.98rem;
+            outline: none;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: #FBBF24;
+        }
+
+        .calc-results {
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 18px;
+            padding: 28px;
+        }
+
+        .result-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .result-row:last-of-type {
+            border-bottom: none;
+        }
+
+        .result-row span {
+            color: #CBD5E1;
+            font-size: 0.92rem;
+        }
+
+        .result-row strong {
+            font-size: 1.2rem;
+            color: #FBBF24;
+        }
+
+        .result-highlight {
+            background: rgba(217, 119, 6, 0.2);
+            border: 1px solid rgba(251, 191, 36, 0.4);
+            border-radius: 12px;
+            padding: 16px;
+            margin-top: 16px;
+            text-align: center;
+        }
+
+        .result-highlight span {
+            display: block;
+            font-size: 0.85rem;
+            color: #FDE68A;
+        }
+
+        .result-highlight strong {
+            font-size: 1.75rem;
+            color: var(--white);
+        }
+
+        /* Contact & Booking */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 36px;
+            align-items: start;
+        }
+
+        .contact-cards {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .contact-item {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+            text-decoration: none;
+            color: var(--text-dark);
+            transition: border-color 0.2s, transform 0.2s;
+        }
+
+        .contact-item:hover {
+            border-color: var(--accent);
+            transform: translateY(-2px);
+        }
+
+        .contact-item strong {
+            display: block;
+            font-size: 1rem;
+            color: var(--primary);
+        }
+
+        .contact-item span {
+            font-size: 0.88rem;
+            color: var(--text-muted);
+        }
+
+        .badge-link {
+            background: var(--accent-soft);
+            color: var(--accent-hover);
+            padding: 6px 12px;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 0.82rem;
+            white-space: nowrap;
+        }
+
+        .booking-box {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 32px;
+            box-shadow: var(--shadow);
+        }
+
+        .booking-box .form-group label {
+            color: var(--primary);
+        }
+
+        .booking-box .form-group input,
+        .booking-box .form-group select,
+        .booking-box .form-group textarea {
+            background: var(--bg-light);
+            border: 1px solid var(--border);
+            color: var(--text-dark);
+        }
+
+        .generated-msg-box {
+            margin-top: 20px;
+            padding: 16px;
+            background: #F1F5F9;
+            border-radius: 12px;
+            border: 1px dashed #94A3B8;
+            display: none;
+        }
+
+        .generated-msg-box pre {
+            white-space: pre-wrap;
+            font-family: inherit;
+            font-size: 0.9rem;
+            color: var(--primary);
+            margin-bottom: 12px;
+        }
+
+        .msg-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary);
+            color: #94A3B8;
+            padding: 40px 0;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: #FBBF24;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        @media (max-width: 900px) {
+            .hero-grid,
+            .calc-wrapper,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            nav ul {
+                display: none;
+            }
+        }
+
+        @media (max-width: 560px) {
+            .calc-inputs {
+                grid-template-columns: 1fr;
+            }
+            .hero-metrics {
+                grid-template-columns: 1fr;
+                gap: 14px;
+            }
+            .calc-wrapper {
+                padding: 26px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-wrapper">
+            <a href="#top" class="brand">
+                <div class="brand-badge">AH</div>
+                <div class="brand-text">
+                    <strong data-i18n="brandName">آلاء حسن الطيب</strong>
+                    <span data-i18n="brandRole">استشارات مالية وتسعير وضبط تكاليف</span>
+                </div>
+            </a>
+
+            <nav>
+                <ul>
+                    <li><a href="#services" data-i18n="navServices">الخدمات</a></li>
+                    <li><a href="#process" data-i18n="navProcess">منهجية العمل</a></li>
+                    <li><a href="#calculator" data-i18n="navCalculator">حاسبة التسعير</a></li>
+                    <li><a href="#contact" data-i18n="navContact">تواصل معي</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="langToggle" class="lang-btn" type="button">English</button>
+                <a href="#contact" class="btn btn-primary" data-i18n="navCta">احجز استشارة</a>
+            </div>
+        </div>
+    </header>
+
+    <main id="top">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container hero-grid">
+                <div>
+                    <div class="hero-tag" data-i18n="heroTag">● استشارات مالية تشخيصية بنطاق عمل واضح</div>
+                    <h1 data-i18n="heroTitle">حوّل أرقام مشروعك إلى <span>قرارات تسعير مربحة</span> ونمو مستدام</h1>
+                    <p data-i18n="heroSubtitle">أساعد أصحاب المشاريع الصغيرة والمتوسطة، المصانع، والمتاجر على اكتشاف التكاليف الخفية، بناء نماذج تسعير دقيقة، وتنظيم الدورة المالية دون تعقيد.</p>
+
+                    <div class="hero-cta">
+                        <a href="#contact" class="btn btn-primary" data-i18n="heroPrimaryBtn">اطلب جلسة تشخيص مالي</a>
+                        <a href="https://www.linkedin.com/in/alaahassanaltayeb" target="_blank" rel="noopener noreferrer" class="btn btn-outline" data-i18n="heroLinkedinBtn">الملف المهني على LinkedIn</a>
+                    </div>
+
+                    <div class="hero-metrics">
+                        <div class="metric">
+                            <strong>+10</strong>
+                            <span data-i18n="metric1">سنوات خبرة مالية ومحاسبية</span>
+                        </div>
+                        <div class="metric">
+                            <strong>MBA</strong>
+                            <span data-i18n="metric2">ماجستير إدارة الأعمال - المالية</span>
+                        </div>
+                        <div class="metric">
+                            <strong>ERP & Excel</strong>
+                            <span data-i18n="metric3">نمذجة مالية وتكاليف صناعية</span>
+                        </div>
+                    </div>
+                </div>
+
+                <aside class="hero-card">
+                    <div class="profile-header">
+                        <div class="avatar-circle">آلاء</div>
+                        <div>
+                            <h2 data-i18n="cardName">آلاء حسن الطيب</h2>
+                            <p data-i18n="cardTitle">مستشارة مالية ومختصة تسعير وضبط تكاليف</p>
+                        </div>
+                    </div>
+                    <ul class="cred-list">
+                        <li>
+                            <span class="cred-dot"></span>
+                            <span data-i18n="cred1">ماجستير إدارة الأعمال في الإدارة المالية (MBA) وبكالوريوس إدارة الأعمال تخصص المالية.</span>
+                        </li>
+                        <li>
+                            <span class="cred-dot"></span>
+                            <span data-i18n="cred2">خبرة عملية في قطاعات التصنيع الغذائي، التجارة، المقاولات، المطاعم، العطور، والتقنية.</span>
+                        </li>
+                        <li>
+                            <span class="cred-dot"></span>
+                            <span data-i18n="cred3">تصميم هياكل التكاليف، تسعير المنتجات والخدمات، وإعداد أنظمة Odoo ERP والنماذج المالية.</span>
+                        </li>
+                    </ul>
+                    <a href="#calculator" class="btn btn-primary" style="width: 100%;" data-i18n="cardBtn">جرّب حاسبة هامش الربح مجاناً</a>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow" data-i18n="servicesEyebrow">الخدمات الاستشارية</span>
+                    <h2 data-i18n="servicesTitle">حلول مالية عملية مصممة لحماية أرباحك</h2>
+                    <p data-i18n="servicesDesc">نعمل وفق باقات استشارية محددة النطاق والمخرجات تمنحك وضوحاً مالياً فورياً دون الحاجة لتعيين بدوام كامل.</p>
+                </div>
+
+                <div class="services-grid">
+                    <article class="service-card">
+                        <div class="service-icon">01</div>
+                        <h3 data-i18n="srv1Title">تسعير المنتجات والخدمات</h3>
+                        <p data-i18n="srv1Desc">حساب التكلفة الحقيقية لكل منتج أو باقة خدمة (مواد خام، عمالة، تشغيل، هالك) وتحديد السعر العادل الذي يحقق هامش الربح المستهدف.</p>
+                        <div class="service-deliverable" data-i18n="srv1Out">المخرج: نموذج تسعير ديناميكي جاهز</div>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">02</div>
+                        <h3 data-i18n="srv2Title">ضبط التكاليف وتحليل الربحية</h3>
+                        <p data-i18n="srv2Desc">مراجعة مصروفات التشغيل، كشف نقاط الهدر، وتحديد المنتجات أو الفروع الأكثر ربحية لاتخاذ قرارات توسع مبنية على أرقام دقيقة.</p>
+                        <div class="service-deliverable" data-i18n="srv2Out">المخرج: تقرير تشخيصي وخطة خفض الهدر</div>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">03</div>
+                        <h3 data-i18n="srv3Title">هيكلة الحسابات ومراكز التكلفة</h3>
+                        <p data-i18n="srv3Desc">بناء دليل حسابات موحد ومراكز تكلفة واضحة تفصل بين الأنشطة والمشاريع وتمنحك تقارير أداء شهرية سهلة القراءة.</p>
+                        <div class="service-deliverable" data-i18n="srv3Out">المخرج: دليل حسابات وهيكل تقارير</div>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">04</div>
+                        <h3 data-i18n="srv4Title">تهيئة التدفقات المالية وأنظمة ERP</h3>
+                        <p data-i18n="srv4Desc">تصميم المتطلبات المحاسبية وربط المبيعات والمخزون والتصنيع مع الإدارة المالية في أنظمة Odoo أو نماذج Excel المتقدمة.</p>
+                        <div class="service-deliverable" data-i18n="srv4Out">المخرج: خارطة تدفق مالي ونماذج رقابة</div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Section -->
+        <section id="process" class="process-bg">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow" data-i18n="procEyebrow">كيف نعمل معاً؟</span>
+                    <h2 data-i18n="procTitle">منهجية واضحة من التشخيص إلى التنفيذ</h2>
+                    <p data-i18n="procDesc">خطوات عملية سريعة تضمن لك الحصول على نتائج ملموسة في وقت قياسي.</p>
+                </div>
+
+                <div class="steps-grid">
+                    <div class="step-card">
+                        <span class="step-num" data-i18n="step1Num">الخطوة 01</span>
+                        <h3 data-i18n="step1Title">جلسة استكشاف وتشخيص</h3>
+                        <p data-i18n="step1Desc">فهم طبيعة نشاطك التجاري، التحديات الحالية في التسعير أو التدفقات النقدية، وتحديد نطاق الاستشارة بدقة.</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num" data-i18n="step2Num">الخطوة 02</span>
+                        <h3 data-i18n="step2Title">جمع وتحليل البيانات المالية</h3>
+                        <p data-i18n="step2Desc">مراجعة فواتير التكاليف، قوائم المواد (BOM)، والمصاريف التشغيلية مع الالتزام التام بسرية البيانات.</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num" data-i18n="step3Num">الخطوة 03</span>
+                        <h3 data-i18n="step3Title">بناء النموذج المالي والتسعير</h3>
+                        <p data-i18n="step3Desc">إعداد جداول التسعير، تحليل نقطة التعادل، وتحديد هوامش الربح لكل منتج أو خدمة.</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num" data-i18n="step4Num">الخطوة 04</span>
+                        <h3 data-i18n="step4Title">التسليم والتدريب العملي</h3>
+                        <p data-i18n="step4Desc">تسليم النماذج والتوصيات وشرح طريقة تحديث الأسعار مستقبلاً عند تغير أسعار المدخلات أو العملة.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Pricing Calculator -->
+        <section id="calculator">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow" data-i18n="calcEyebrow">أداة مجانية لأصحاب المشاريع</span>
+                    <h2 data-i18n="calcTitle">حاسبة التسعير وهامش الربح السريعة</h2>
+                    <p data-i18n="calcDesc">أدخل تكاليف الوحدة ونسبة الربح المستهدفة لمعرفة سعر البيع المقترح وصافي الربح فوراً.</p>
+                </div>
+
+                <div class="calc-wrapper">
+                    <div class="calc-inputs">
+                        <div class="form-group">
+                            <label for="directCost" data-i18n="lblDirect">التكلفة المباشرة للوحدة (مواد / شراء)</label>
+                            <input type="number" id="directCost" value="100" min="0" step="0.01">
+                        </div>
+                        <div class="form-group">
+                            <label for="overheadCost" data-i18n="lblOverhead">التكاليف غير المباشرة للوحدة (تغليف / تشغيل)</label>
+                            <input type="number" id="overheadCost" value="25" min="0" step="0.01">
+                        </div>
+                        <div class="form-group">
+                            <label for="targetMargin" data-i18n="lblMargin">هامش الربح المستهدف (%)</label>
+                            <input type="number" id="targetMargin" value="30" min="1" max="95" step="0.5">
+                        </div>
+                        <div class="form-group">
+                            <label for="monthlyUnits" data-i18n="lblUnits">الكمية المتوقع بيعها شهرياً</label>
+                            <input type="number" id="monthlyUnits" value="200" min="1" step="1">
+                        </div>
+                    </div>
+
+                    <div class="calc-results">
+                        <div class="result-row">
+                            <span data-i18n="resTotalCost">إجمالي تكلفة الوحدة:</span>
+                            <strong id="outUnitCost">125.00</strong>
+                        </div>
+                        <div class="result-row">
+                            <span data-i18n="resUnitProfit">صافي ربح الوحدة:</span>
+                            <strong id="outUnitProfit">53.57</strong>
+                        </div>
+                        <div class="result-row">
+                            <span data-i18n="resMonthlyProfit">إجمالي الربح الشهري المتوقع:</span>
+                            <strong id="outMonthlyProfit">10,714.29</strong>
+                        </div>
+                        <div class="result-highlight">
+                            <span data-i18n="resSuggestedPrice">سعر البيع المقترح للوحدة</span>
+                            <strong id="outSuggestedPrice">178.57</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Smart Booking -->
+        <section id="contact" class="process-bg">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow" data-i18n="contactEyebrow">ابدأ خطوتك المالية القادمة</span>
+                    <h2 data-i18n="contactTitle">تواصل معي أو جهّز طلب استشارتك</h2>
+                    <p data-i18n="contactDesc">اختر قناة التواصل المناسبة لك، أو املأ النموذج السريع لتوليد رسالة استشارة جاهزة للإرسال.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-cards">
+                        <a href="https://www.linkedin.com/in/alaahassanaltayeb" target="_blank" rel="noopener noreferrer" class="contact-item">
+                            <div>
+                                <strong>LinkedIn</strong>
+                                <span data-i18n="liDesc">تواصل مهني مباشر واطلع على الخبرات والمؤهلات</span>
+                            </div>
+                            <span class="badge-link" data-i18n="openLink">زيارة الحساب</span>
+                        </a>
+
+                        <a href="https://www.instagram.com/alaa.hassan.finance" target="_blank" rel="noopener noreferrer" class="contact-item">
+                            <div>
+                                <strong>Instagram (@alaa.hassan.finance)</strong>
+                                <span data-i18n="igDesc">نصائح يومية في التسعير وضبط التكاليف والرسائل المباشرة</span>
+                            </div>
+                            <span class="badge-link" data-i18n="openLink">فتح الحساب</span>
+                        </a>
+
+                        <div class="contact-item">
+                            <div>
+                                <strong data-i18n="freelanceTitle">منصات العمل الحر (مستقل وخمسات)</strong>
+                                <span data-i18n="freelanceDesc">متاحة لتنفيذ دراسات التسعير والنماذج المالية عن بُعد</span>
+                            </div>
+                            <span class="badge-link" data-i18n="remoteBadge">عن بُعد</span>
+                        </div>
+                    </div>
+
+                    <div class="booking-box">
+                        <form id="consultForm">
+                            <div class="form-group" style="margin-bottom: 14px;">
+                                <label for="clientName" data-i18n="frmName">الاسم أو اسم المشروع</label>
+                                <input type="text" id="clientName" required placeholder="مثال: شركة النور للتجارة">
+                            </div>
+
+                            <div class="form-group" style="margin-bottom: 14px;">
+                                <label for="serviceType" data-i18n="frmService">نوع الخدمة المطلوبة</label>
+                                <select id="serviceType">
+                                    <option value="pricing" data-i18n="opt1">تسعير المنتجات / الخدمات</option>
+                                    <option value="cost" data-i18n="opt2">ضبط التكاليف وتحليل الربحية</option>
+                                    <option value="coa" data-i18n="opt3">بناء دليل حسابات ومراكز تكلفة</option>
+                                    <option value="erp" data-i18n="opt4">تهيئة التدفقات المالية / Odoo</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group" style="margin-bottom: 18px;">
+                                <label for="projectNotes" data-i18n="frmNotes">نبذة مختصرة عن مشروعك أو التحدي الحالي</label>
+                                <textarea id="projectNotes" rows="3" placeholder="مثال: لدينا 15 منتج غذائي ونحتاج مراجعة التكاليف وهوامش الربح..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary" style="width: 100%;" data-i18n="frmBtn">تجهيز رسالة طلب الاستشارة</button>
+                        </form>
+
+                        <div id="generatedBox" class="generated-msg-box">
+                            <pre id="generatedText"></pre>
+                            <div class="msg-actions">
+                                <button type="button" id="copyBtn" class="btn btn-primary" style="padding: 8px 16px; font-size: 0.85rem;" data-i18n="copyBtn">نسخ الرسالة</button>
+                                <a href="https://www.linkedin.com/in/alaahassanaltayeb" target="_blank" rel="noopener noreferrer" class="btn" style="background: #0A66C2; color: #fff; padding: 8px 16px; font-size: 0.85rem;" data-i18n="sendLiBtn">إرسال عبر LinkedIn</a>
+                                <a href="https://www.instagram.com/alaa.hassan.finance" target="_blank" rel="noopener noreferrer" class="btn" style="background: #E1306C; color: #fff; padding: 8px 16px; font-size: 0.85rem;" data-i18n="sendIgBtn">إرسال عبر Instagram</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p data-i18n="footerCopy">© 2026 آلاء حسن الطيب — جميع الحقوق محفوظة | استشارات مالية وتسعير وضبط تكاليف</p>
+            <p style="margin-top: 8px;">
+                <a href="https://www.linkedin.com/in/alaahassanaltayeb" target="_blank" rel="noopener noreferrer">LinkedIn</a> •
+                <a href="https://www.instagram.com/alaa.hassan.finance" target="_blank" rel="noopener noreferrer">Instagram</a>
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        const translations = {
+            ar: {
+                brandName: "آلاء حسن الطيب",
+                brandRole: "استشارات مالية وتسعير وضبط تكاليف",
+                navServices: "الخدمات",
+                navProcess: "منهجية العمل",
+                navCalculator: "حاسبة التسعير",
+                navContact: "تواصل معي",
+                navCta: "احجز استشارة",
+                langBtn: "English",
+                heroTag: "● استشارات مالية تشخيصية بنطاق عمل واضح",
+                heroTitle: "حوّل أرقام مشروعك إلى <span>قرارات تسعير مربحة</span> ونمو مستدام",
+                heroSubtitle: "أساعد أصحاب المشاريع الصغيرة والمتوسطة، المصانع، والمتاجر على اكتشاف التكاليف الخفية، بناء نماذج تسعير دقيقة، وتنظيم الدورة المالية دون تعقيد.",
+                heroPrimaryBtn: "اطلب جلسة تشخيص مالي",
+                heroLinkedinBtn: "الملف المهني على LinkedIn",
+                metric1: "سنوات خبرة مالية ومحاسبية",
+                metric2: "ماجستير إدارة الأعمال - المالية",
+                metric3: "نمذجة مالية وتكاليف صناعية",
+                cardName: "آلاء حسن الطيب",
+                cardTitle: "مستشارة مالية ومختصة تسعير وضبط تكاليف",
+                cred1: "ماجستير إدارة الأعمال في الإدارة المالية (MBA) وبكالوريوس إدارة الأعمال تخصص المالية.",
+                cred2: "خبرة عملية في قطاعات التصنيع الغذائي، التجارة، المقاولات، المطاعم، العطور، والتقنية.",
+                cred3: "تصميم هياكل التكاليف، تسعير المنتجات والخدمات، وإعداد أنظمة Odoo ERP والنماذج المالية.",
+                cardBtn: "جرّب حاسبة هامش الربح مجاناً",
+                servicesEyebrow: "الخدمات الاستشارية",
+                servicesTitle: "حلول مالية عملية مصممة لحماية أرباحك",
+                servicesDesc: "نعمل وفق باقات استشارية محددة النطاق والمخرجات تمنحك وضوحاً مالياً فورياً دون الحاجة لتعيين بدوام كامل.",
+                srv1Title: "تسعير المنتجات والخدمات",
+                srv1Desc: "حساب التكلفة الحقيقية لكل منتج أو باقة خدمة (مواد خام، عمالة، تشغيل، هالك) وتحديد السعر العادل الذي يحقق هامش الربح المستهدف.",
+                srv1Out: "المخرج: نموذج تسعير ديناميكي جاهز",
+                srv2Title: "ضبط التكاليف وتحليل الربحية",
+                srv2Desc: "مراجعة مصروفات التشغيل، كشف نقاط الهدر، وتحديد المنتجات أو الفروع الأكثر ربحية لاتخاذ قرارات توسع مبنية على أرقام دقيقة.",
+                srv2Out: "المخرج: تقرير تشخيصي وخطة خفض الهدر",
+                srv3Title: "هيكلة الحسابات ومراكز التكلفة",
+                srv3Desc: "بناء دليل حسابات موحد ومراكز تكلفة واضحة تفصل بين الأنشطة والمشاريع وتمنحك تقارير أداء شهرية سهلة القراءة.",
+                srv3Out: "المخرج: دليل حسابات وهيكل تقارير",
+                srv4Title: "تهيئة التدفقات المالية وأنظمة ERP",
+                srv4Desc: "تصميم المتطلبات المحاسبية وربط المبيعات والمخزون والتصنيع مع الإدارة المالية في أنظمة Odoo أو نماذج Excel المتقدمة.",
+                srv4Out: "المخرج: خارطة تدفق مالي ونماذج رقابة",
+                procEyebrow: "كيف نعمل معاً؟",
+                procTitle: "منهجية واضحة من التشخيص إلى التنفيذ",
+                procDesc: "خطوات عملية سريعة تضمن لك الحصول على نتائج ملموسة في وقت قياسي.",
+                step1Num: "الخطوة 01",
+                step1Title: "جلسة استكشاف وتشخيص",
+                step1Desc: "فهم طبيعة نشاطك التجاري، التحديات الحالية في التسعير أو التدفقات النقدية، وتحديد نطاق الاستشارة بدقة.",
+                step2Num: "الخطوة 02",
+                step2Title: "جمع وتحليل البيانات المالية",
+                step2Desc: "مراجعة فواتير التكاليف، قوائم المواد (BOM)، والمصاريف التشغيلية مع الالتزام التام بسرية البيانات.",
+                step3Num: "الخطوة 03",
+                step3Title: "بناء النموذج المالي والتسعير",
+                step3Desc: "إعداد جداول التسعير، تحليل نقطة التعادل، وتحديد هوامش الربح لكل منتج أو خدمة.",
+                step4Num: "الخطوة 04",
+                step4Title: "التسليم والتدريب العملي",
+                step4Desc: "تسليم النماذج والتوصيات وشرح طريقة تحديث الأسعار مستقبلاً عند تغير أسعار المدخلات أو العملة.",
+                calcEyebrow: "أداة مجانية لأصحاب المشاريع",
+                calcTitle: "حاسبة التسعير وهامش الربح السريعة",
+                calcDesc: "أدخل تكاليف الوحدة ونسبة الربح المستهدفة لمعرفة سعر البيع المقترح وصافي الربح فوراً.",
+                lblDirect: "التكلفة المباشرة للوحدة (مواد / شراء)",
+                lblOverhead: "التكاليف غير المباشرة للوحدة (تغليف / تشغيل)",
+                lblMargin: "هامش الربح المستهدف (%)",
+                lblUnits: "الكمية المتوقع بيعها شهرياً",
+                resTotalCost: "إجمالي تكلفة الوحدة:",
+                resUnitProfit: "صافي ربح الوحدة:",
+                resMonthlyProfit: "إجمالي الربح الشهري المتوقع:",
+                resSuggestedPrice: "سعر البيع المقترح للوحدة",
+                contactEyebrow: "ابدأ خطوتك المالية القادمة",
+                contactTitle: "تواصل معي أو جهّز طلب استشارتك",
+                contactDesc: "اختر قناة التواصل المناسبة لك، أو املأ النموذج السريع لتوليد رسالة استشارة جاهزة للإرسال.",
+                liDesc: "تواصل مهني مباشر واطلع على الخبرات والمؤهلات",
+                igDesc: "نصائح يومية في التسعير وضبط التكاليف والرسائل المباشرة",
+                openLink: "زيارة الحساب",
+                freelanceTitle: "منصات العمل الحر (مستقل وخمسات)",
+                freelanceDesc: "متاحة لتنفيذ دراسات التسعير والنماذج المالية عن بُعد",
+                remoteBadge: "عن بُعد",
+                frmName: "الاسم أو اسم المشروع",
+                frmService: "نوع الخدمة المطلوبة",
+                opt1: "تسعير المنتجات / الخدمات",
+                opt2: "ضبط التكاليف وتحليل الربحية",
+                opt3: "بناء دليل حسابات ومراكز تكلفة",
+                opt4: "تهيئة التدفقات المالية / Odoo",
+                frmNotes: "نبذة مختصرة عن مشروعك أو التحدي الحالي",
+                frmBtn: "تجهيز رسالة طلب الاستشارة",
+                copyBtn: "نسخ الرسالة",
+                copiedBtn: "تم النسخ ✓",
+                sendLiBtn: "إرسال عبر LinkedIn",
+                sendIgBtn: "إرسال عبر Instagram",
+                footerCopy: "© 2026 آلاء حسن الطيب — جميع الحقوق محفوظة | استشارات مالية وتسعير وضبط تكاليف",
+                phName: "مثال: شركة النور للتجارة",
+                phNotes: "مثال: لدينا 15 منتج غذائي ونحتاج مراجعة التكاليف وهوامش الربح..."
+            },
+            en: {
+                brandName: "Alaa Hassan Al-Tayeb",
+                brandRole: "Financial Consulting, Pricing & Cost Control",
+                navServices: "Services",
+                navProcess: "Methodology",
+                navCalculator: "Pricing Calculator",
+                navContact: "Contact",
+                navCta: "Book Consultation",
+                langBtn: "عربي",
+                heroTag: "● Scope-Based Diagnostic Financial Consulting",
+                heroTitle: "Turn Your Business Numbers Into <span>Profitable Pricing</span> & Sustainable Growth",
+                heroSubtitle: "I help SMEs, factories, and retail businesses uncover hidden costs, build accurate pricing models, and structure financial workflows without complexity.",
+                heroPrimaryBtn: "Request a Diagnostic Session",
+                heroLinkedinBtn: "View LinkedIn Profile",
+                metric1: "Years of Finance & Accounting Experience",
+                metric2: "Master of Business Administration (Finance)",
+                metric3: "Financial Modeling & Industrial Costing",
+                cardName: "Alaa Hassan Al-Tayeb",
+                cardTitle: "Financial Consultant | Pricing & Cost Control Specialist",
+                cred1: "MBA in Finance & Financial Management and BBA specializing in Finance.",
+                cred2: "Hands-on experience across food manufacturing, trading, contracting, F&B, perfumes, and tech.",
+                cred3: "Designing cost structures, product & service pricing models, and Odoo ERP financial workflows.",
+                cardBtn: "Try the Free Profit Margin Calculator",
+                servicesEyebrow: "Consulting Services",
+                servicesTitle: "Practical Financial Solutions Built to Protect Your Margins",
+                servicesDesc: "Clear, deliverable-driven consulting packages that give you immediate financial clarity without full-time overhead.",
+                srv1Title: "Product & Service Pricing",
+                srv1Desc: "Calculate the true unit cost (raw materials, labor, overhead, waste) and set optimal prices that achieve your target profit margin.",
+                srv1Out: "Deliverable: Dynamic Pricing Model",
+                srv2Title: "Cost Control & Profitability Analysis",
+                srv2Desc: "Audit operating expenses, eliminate cost leakage, and identify your highest-margin products or branches for data-backed growth.",
+                srv2Out: "Deliverable: Diagnostic Report & Cost-Saving Plan",
+                srv3Title: "Chart of Accounts & Cost Centers",
+                srv3Desc: "Establish a unified Chart of Accounts and clear cost centers separating business lines for clean monthly performance reporting.",
+                srv3Out: "Deliverable: Structured COA & Reporting Framework",
+                srv4Title: "Financial Workflows & ERP Setup",
+                srv4Desc: "Design accounting requirements connecting sales, inventory, and manufacturing to financial reporting in Odoo ERP or advanced Excel.",
+                srv4Out: "Deliverable: Financial Workflow Map & Control Templates",
+                procEyebrow: "How We Work",
+                procTitle: "A Clear Path From Diagnosis to Execution",
+                procDesc: "Fast, structured steps designed to deliver measurable financial clarity in record time.",
+                step1Num: "Step 01",
+                step1Title: "Discovery & Diagnosis",
+                step1Desc: "Understand your business model, current pricing or cash-flow bottlenecks, and define the exact consulting scope.",
+                step2Num: "Step 02",
+                step2Title: "Financial Data Analysis",
+                step2Desc: "Review cost invoices, Bills of Materials (BOM), and operating expenses under strict data confidentiality.",
+                step3Num: "Step 03",
+                step3Title: "Financial & Pricing Modeling",
+                step3Desc: "Build custom pricing sheets, break-even analyses, and target margin structures per product or service.",
+                step4Num: "Step 04",
+                step4Title: "Handover & Practical Training",
+                step4Desc: "Deliver ready-to-use models and train your team on updating prices whenever input costs or FX rates shift.",
+                calcEyebrow: "Free Tool for Business Owners",
+                calcTitle: "Quick Pricing & Profit Margin Calculator",
+                calcDesc: "Enter your unit costs and target profit margin to instantly calculate the recommended selling price and net profit.",
+                lblDirect: "Direct Unit Cost (Materials / Purchase)",
+                lblOverhead: "Indirect Unit Cost (Packaging / Overhead)",
+                lblMargin: "Target Profit Margin (%)",
+                lblUnits: "Expected Monthly Sales Volume",
+                resTotalCost: "Total Unit Cost:",
+                resUnitProfit: "Net Profit per Unit:",
+                resMonthlyProfit: "Projected Monthly Profit:",
+                resSuggestedPrice: "Recommended Selling Price / Unit",
+                contactEyebrow: "Start Your Next Financial Step",
+                contactTitle: "Connect With Me or Prepare Your Inquiry",
+                contactDesc: "Choose your preferred channel below, or fill out the quick form to generate a ready-to-send consultation message.",
+                liDesc: "Direct professional networking, credentials, and experience",
+                igDesc: "Daily pricing & cost-control insights and direct messages",
+                openLink: "Visit Profile",
+                freelanceTitle: "Freelance Platforms (Mostaql & Khamsat)",
+                freelanceDesc: "Available for remote pricing studies and financial modeling projects",
+                remoteBadge: "Remote",
+                frmName: "Your Name or Business Name",
+                frmService: "Required Service",
+                opt1: "Product / Service Pricing",
+                opt2: "Cost Control & Profitability Analysis",
+                opt3: "Chart of Accounts & Cost Centers",
+                opt4: "Financial Workflows / Odoo Setup",
+                frmNotes: "Brief overview of your business or current challenge",
+                frmBtn: "Generate Consultation Message",
+                copyBtn: "Copy Message",
+                copiedBtn: "Copied ✓",
+                sendLiBtn: "Send via LinkedIn",
+                sendIgBtn: "Send via Instagram",
+                footerCopy: "© 2026 Alaa Hassan Al-Tayeb — All Rights Reserved | Financial Consulting, Pricing & Cost Control",
+                phName: "e.g., Al-Noor Trading Co.",
+                phNotes: "e.g., We have 15 food products and need a full cost and margin review..."
+            }
+        };
+
+        let currentLang = 'ar';
+
+        function applyLanguage(lang) {
+            currentLang = lang;
+            const htmlEl = document.documentElement;
+            htmlEl.setAttribute('lang', lang);
+            htmlEl.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+
+            const dict = translations[lang];
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (dict[key]) {
+                    el.innerHTML = dict[key];
+                }
+            });
+
+            document.getElementById('langToggle').textContent = dict.langBtn;
+            document.getElementById('clientName').placeholder = dict.phName;
+            document.getElementById('projectNotes').placeholder = dict.phNotes;
+            document.title = lang === 'ar'
+                ? 'آلاء حسن الطيب | استشارات مالية وتسعير وضبط تكاليف'
+                : 'Alaa Hassan Al-Tayeb | Financial Consulting & Pricing';
+        }
+
+        document.getElementById('langToggle').addEventListener('click', () => {
+            applyLanguage(currentLang === 'ar' ? 'en' : 'ar');
+        });
+
+        // Calculator Logic
+        function updateCalculator() {
+            const direct = parseFloat(document.getElementById('directCost').value) || 0;
+            const overhead = parseFloat(document.getElementById('overheadCost').value) || 0;
+            let margin = parseFloat(document.getElementById('targetMargin').value) || 0;
+            const units = parseFloat(document.getElementById('monthlyUnits').value) || 0;
+
+            if (margin >= 99) margin = 99;
+            if (margin < 0) margin = 0;
+
+            const totalUnitCost = direct + overhead;
+            const sellingPrice = margin < 100 ? totalUnitCost / (1 - margin / 100) : totalUnitCost;
+            const unitProfit = sellingPrice - totalUnitCost;
+            const monthlyProfit = unitProfit * units;
+
+            const fmt = (num) => num.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+            document.getElementById('outUnitCost').textContent = fmt(totalUnitCost);
+            document.getElementById('outUnitProfit').textContent = fmt(unitProfit);
+            document.getElementById('outMonthlyProfit').textContent = fmt(monthlyProfit);
+            document.getElementById('outSuggestedPrice').textContent = fmt(sellingPrice);
+        }
+
+        ['directCost', 'overheadCost', 'targetMargin', 'monthlyUnits'].forEach(id => {
+            document.getElementById(id).addEventListener('input', updateCalculator);
+        });
+        updateCalculator();
+
+        // Consultation Message Generator
+        document.getElementById('consultForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('clientName').value.trim();
+            const selectEl = document.getElementById('serviceType');
+            const serviceLabel = selectEl.options[selectEl.selectedIndex].text;
+            const notes = document.getElementById('projectNotes').value.trim();
+
+            let message = '';
+            if (currentLang === 'ar') {
+                message = `مرحباً أستاذة آلاء حسن الطيب،
+الاسم / المشروع: ${name}
+الخدمة المطلوبة: ${serviceLabel}
+تفاصيل إضافية: ${notes || 'أرغب في مناقشة تفاصيل المشروع وتحديد موعد جلسة تشخيص مالي.'}`;
+            } else {
+                message = `Hello Ms. Alaa Hassan Al-Tayeb,
+Name / Business: ${name}
+Requested Service: ${serviceLabel}
+Details: ${notes || 'I would like to discuss our business needs and schedule a financial diagnostic session.'}`;
+            }
+
+            document.getElementById('generatedText').textContent = message;
+            document.getElementById('generatedBox').style.display = 'block';
+        });
+
+        document.getElementById('copyBtn').addEventListener('click', function() {
+            const text = document.getElementById('generatedText').textContent;
+            navigator.clipboard.writeText(text).then(() => {
+                const btn = this;
+                btn.textContent = translations[currentLang].copiedBtn;
+                setTimeout(() => {
+                    btn.textContent = translations[currentLang].copyBtn;
+                }, 2000);
+            });
+        });
+    </script>
+</body>
+</html>
